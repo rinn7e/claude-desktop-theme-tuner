@@ -27,6 +27,12 @@ is in [its README](../package/claude-mod/README.md).
 
 ## Keep in step
 
+- The Privacy section of `README.md` lists every party that sees a visit and
+  everything the site keeps in the browser. A change that adds or removes a
+  request to another host (a `fetch`, a script, a font, an embed), something
+  kept in the browser (a cookie, `localStorage`), an analytics tool (also one
+  turned on in the Cloudflare dashboard) or a move to another host updates it
+  in the same commit.
 - The presets of the mod (`package/claude-mod/hooks/presets.ts`) are
   generated from the presets of the web app: after changing a preset,
   `pnpm test -u` writes them again.

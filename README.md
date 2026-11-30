@@ -86,6 +86,15 @@ Everything else is in [doc/development.md](doc/development.md). Open work is
 in the [issues](https://github.com/rinn7e/claude-desktop-theme-tuner/issues);
 see [CONTRIBUTING.md](CONTRIBUTING.md).
 
+## Privacy
+
+The site sets no cookies and has no accounts. A visit is seen by Cloudflare,
+which serves `rinn7e.com` and counts visits with Cloudflare Web Analytics (no
+cookies, no personal data, in the built site only, see
+`package/web-app/vite.config.ts`). The tuner keeps your setup, your theme
+slots and the dismissed banners in `localStorage` of your browser, and never
+sends them anywhere.
+
 ## Support
 
 Like it? [Sponsor me on GitHub](https://github.com/sponsors/rinn7e).
