@@ -27,6 +27,11 @@ is in [its README](../package/claude-mod/README.md).
 
 ## Keep in step
 
+- Every page of the app has an entry in `seoPageList`
+  (`package/web-app/src/common/seo.ts`): its title, description and path.
+  The build writes a copy of the app at that path with them filled in, so
+  the page answers 200 with its own canonical address, and lists it in
+  `sitemap.xml`. `test/seo.test.ts` fails until a new screen has its entry.
 - The Privacy section of `README.md` lists every party that sees a visit and
   everything the site keeps in the browser. A change that adds or removes a
   request to another host (a `fetch`, a script, a font, an embed), something
